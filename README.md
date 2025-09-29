@@ -109,11 +109,6 @@ python seed.py
 python my_select.py
 ```
 
-6. Інтерактивна демонстрація запитів:
-```bash
-python select_demo.py
-```
-
 ## Підтримувані бази даних
 
 - SQLite (закоментовано в `database.py`)
